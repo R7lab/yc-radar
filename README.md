@@ -66,6 +66,12 @@ Claude Desktop / Cursor MCP config:
 }
 ```
 
+### Try Online on Glama
+
+View the YC-Radar MCP server listing on [Glama (`R7lab/yc-radar`)](https://glama.ai/mcp/servers/R7lab/yc-radar) to:
+- Browse all 3 MCP tools, schemas, and the live quality score badge.
+- Test the server online before installing using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
 ### MCP Tools
 
 1. **`search_yc_startups`** — Sub-3ms keyword & multi-facet search across all 6,425+ Y Combinator startups (through W26/W27) by `query`, `batch` (e.g. `W26`, `F25`, `S25`, `X25`, `winter-2026`), `industry`, `status` (`all`, `Active`, `Acquired`, `Public`, `Inactive`), `hiring_only`, `top_company_only`, and `max_items` (`1..30`).
