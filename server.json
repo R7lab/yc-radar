@@ -1,0 +1,56 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.R7lab/yc-radar",
+  "title": "YC-Radar: Y Combinator 6,425+ Startups, Founders & Jobs",
+  "description": "Search 6,425+ YC startups through W26/W27, cohort analytics, live founder LinkedIn/X & open jobs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://r7ai.xyz/yc",
+  "repository": {
+    "url": "https://github.com/R7lab/yc-radar",
+    "source": "github",
+    "id": "1511731354"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/r7lab/yc-radar:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/yc/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "freeTier": "Free zero-key remote MCP via https://r7ai.xyz/yc/api/mcp (30 calls/hr) or unlimited local Docker stdio",
+      "categories": [
+        "ycombinator",
+        "startups",
+        "venture-capital",
+        "lead-generation",
+        "founders",
+        "jobs",
+        "osint"
+      ],
+      "tools": [
+        "search_yc_startups: Search 6,425+ Y Combinator startups through W26/W27 by keyword, cohort batch, industry, status, hiring flag, and top-company filter",
+        "get_yc_batch_analytics: Retrieve cohort-level YC batch analytics including company count, hiring rate, median/total team size, top industries/tags, and top startups",
+        "get_yc_company_founders_and_jobs: Fetch live Y Combinator company profile, founder LinkedIn/X URLs and bios, and salary/equity-banded open jobs by company slug"
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yc-radar"
+version = "1.0.0"
+description = "Search 6,425+ Y Combinator startups through W26/W27, cohort analytics, live founder LinkedIn/X & salary-banded jobs — CLI & Zero-Key MCP Server."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "beautifulsoup4>=4.12",
+]
+authors = [
+    { name = "R7Lab" }
+]
+keywords = [
+    "ycombinator",
+    "yc",
+    "startups",
+    "venture-capital",
+    "lead-generation",
+    "founders",
+    "jobs",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "osint",
+    "python",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business",
+    "Topic :: Internet :: WWW/HTTP",
+]
+
+[project.scripts]
+yc-radar = "yc_radar:main"
+yc-radar-mcp = "yc_radar:main_stdio"
+
+[project.urls]
+Homepage = "https://r7ai.xyz/yc"
+Repository = "https://github.com/R7lab/yc-radar"
+Issues = "https://github.com/R7lab/yc-radar/issues"
+
+[tool.setuptools]
+py-modules = ["yc_startup_intel", "yc_radar"]
