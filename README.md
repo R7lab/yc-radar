@@ -11,8 +11,8 @@
 - **Live YC Startup Terminal**: [https://r7ai.xyz/yc](https://r7ai.xyz/yc) *(sub-3ms in-memory search across 6,425+ YC startups, SSR cohort & company profiles)*
 - **Remote Streamable-HTTP MCP**: `https://r7ai.xyz/yc/api/mcp` *(Official MCP Registry: `io.github.R7lab/yc-radar`)*
 - **Docker Stdio MCP**: `docker run -i --rm ghcr.io/r7lab/yc-radar:latest`
-- **Pay-Per-Call x402 REST (`$0.01` Base/Polygon USDC)**: `https://r7ai.xyz/mcp/v1/yc-startups`
-- **LIVE Apify Store Actor (PPE, `$0.50/1K` items)**: [apify.com/r7lab/yc-startup-intelligence-scraper](https://apify.com/r7lab/yc-startup-intelligence-scraper)
+- **Pay-Per-Call x402 v2 REST (`$0.01` Base/Polygon USDC)**: `POST https://r7ai.xyz/mcp/v1/yc-startups` ([x402scan listing](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902))
+- **LIVE Apify Store Actor (PPE, `$0.50/1K` items)**: [apify.com/r7lab/yc-startup-intelligence-scraper](https://apify.com/r7lab/yc-startup-intelligence-scraper) · 1-Click Tasks: [`yc-ai-startups-hiring-leads`](https://apify.com/r7lab/yc-startup-intelligence-scraper/yc-ai-startups-hiring-leads) · [`yc-founder-linkedin-x-extractor`](https://apify.com/r7lab/yc-startup-intelligence-scraper/yc-founder-linkedin-x-extractor) · [`yc-batch-analytics-report`](https://apify.com/r7lab/yc-startup-intelligence-scraper/yc-batch-analytics-report)
 
 ---
 
@@ -108,7 +108,8 @@ python3 yc_radar.py --stdio
 ## Bulk & Pay-Per-Call APIs
 
 - **LIVE Apify Store Actor (Pay-Per-Event, `$0.50/1K` items)**: [https://apify.com/r7lab/yc-startup-intelligence-scraper](https://apify.com/r7lab/yc-startup-intelligence-scraper)
-- **x402 Micropayment REST (`$0.01` Base/Polygon USDC, zero signup)**: `POST https://r7ai.xyz/mcp/v1/yc-startups`
+  - **1-Click Public Apify Tasks**: [`yc-ai-startups-hiring-leads`](https://apify.com/r7lab/yc-startup-intelligence-scraper/yc-ai-startups-hiring-leads) · [`yc-founder-linkedin-x-extractor`](https://apify.com/r7lab/yc-startup-intelligence-scraper/yc-founder-linkedin-x-extractor) · [`yc-batch-analytics-report`](https://apify.com/r7lab/yc-startup-intelligence-scraper/yc-batch-analytics-report)
+- **x402 v2 Micropayment REST (`$0.01` Base/Polygon USDC, zero signup)**: `POST https://r7ai.xyz/mcp/v1/yc-startups` ([x402scan listing](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902))
 - **Live Web Terminal, Cohort Analytics & Company Profiles**: [https://r7ai.xyz/yc](https://r7ai.xyz/yc)
 
 ---
