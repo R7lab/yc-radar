@@ -5,6 +5,8 @@
 [![MCP 2025-03-26](https://img.shields.io/badge/MCP-2025--03--26-0ea5e9)](https://r7ai.xyz/yc/api/mcp)
 [![GHCR Multi-Arch](https://img.shields.io/badge/GHCR-amd64%20%7C%20arm64-334155)](https://github.com/R7lab/yc-radar/pkgs/container/yc-radar)
 [![Glama MCP Server](https://glama.ai/mcp/servers/R7lab/yc-radar/badges/score.svg)](https://glama.ai/mcp/servers/R7lab/yc-radar)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-r7lab-yc-radar-c5735bf3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-r7lab-yc-radar-c5735bf3)
+
 
 **Search 6,425+ Y Combinator Startups through W26/W27, Cohort Analytics, Live Founder LinkedIn/X Profiles & Salary-Banded Open Jobs — pure Python (`httpx` + `beautifulsoup4`), zero API keys, CLI & MCP 2025-03-26 Server.**
 
